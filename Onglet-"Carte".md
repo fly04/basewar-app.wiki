@@ -27,6 +27,7 @@ Le bouton positionné dans le coin inférieur gauche est contextuel. Si le joueu
 Plusieurs contraintes doivent être respectées :
 - Le joueur doit posséder suffisamment de diamants. Le prix est calculé ainsi: [nombre de base possédées par le joueur] * 200 = [prix de la base].
 - Aucune autre base ne doit se trouver dans un rayon de 400m.
+- La base ne doit pas avoir le même nom qu'une base déjà existante.
 Si toutes les conditions sont remplies, le joueur se voit demander de nommer sa base et celle-ci est ensuite crée.
 
 <img src="https://i.imgur.com/50t7xMs.png" width="25%">
