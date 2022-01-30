@@ -9,16 +9,18 @@ La carte permet de :
 La position du joueur est indiquée en temps réelle à travers une icone de personnage sur la carte.
 À l'aide du bouton dans l'angle inférieur droit, le joueur peut recentrer facilement la carte sur sa position.
 
-![](https://imgur.com/5xxZJjl)
+![](https://i.imgur.com/5xxZJjl.png)
+
 
 ## Visualisation des bases
 Sur la carte, les bases apparaissent sous la forme d'épingle. Le rayon dans lequel le joueur est considéré comme étant dans la base est représenté par un cercle autour de celles-ci. Cliquer sur une base permet d'accéder à la page dédiée à celle-ci.
 Les bases dans lesquelles ne se trouvent aucun joueur à un instant t sont de couleur bleue.
 Les bases dans lesquelles se trouvent au moins un joueur à un instant t sont de couleur rouge. En survolant une base rouge, il est possible de savoir combien de joueurs se trouvent dans celle-ci.
 
-![](https://imgur.com/KzfITMM)
+![](https://i.imgur.com/KzfITMM.png)
 
-![](https://imgur.com/lekGfEG)
+![](https://i.imgur.com/lekGfEG.png)
+
 
 ## Création de base
 Le bouton positionné dans le coin inférieur gauche est contextuel. Si le joueur ne se trouve pas dans une base, celui-ci a pour fonction de permettre d'en créer de nouvelles, sinon il permet de créer des investissements (voir ci-dessous). Ainsi, à l'aide du bouton "+", le joueur peut créer une base.
@@ -27,7 +29,8 @@ Plusieurs contraintes doivent être respectées :
 - Aucune autre base ne doit se trouver dans un rayon de 400m.
 Si toutes les conditions sont remplies, le joueur se voit demander de nommer sa base et celle-ci est ensuite crée.
 
-![](https://imgur.com/50t7xMs)
+![](https://i.imgur.com/50t7xMs.png)
+
 
 ## Création d'investissement
 À l'aide du bouton contextuel dans le coin inférieur gauche, le joueur peut créer un investissement s'il se trouve dans une base.
@@ -37,7 +40,7 @@ Plusieurs contraintes doivent être respectées :
 - Le joueur doit ne pas déjà avoir investi dans la base en question.
 Si toutes les conditions sont remplies, le joueur peut ainsi créer un investissement.
 
-![](https://imgur.com/CTuDEZK)
+![](https://i.imgur.com/CTuDEZK.png)
 
 
 
