@@ -7,3 +7,5 @@ Basewar est un petit jeu de gestion en temps réel qui utilise votre localisatio
 # Investissez !
 
 Ce n'est pas tout. En passant dans les bases d'autres personnes, vous pouvez investir dedans. Ainsi, vous augmentez le revenu que génère cette base. Vous et toutes les autres personnes présentent gagneront encore plus pour ensuite créer d'autres bases ailleurs dans le monde.
+
+Toutes les informations de vos revenus se trouvent dans l'en-tête, à droite: combien vous avez de sous au total et combien vous gagnez par seconde.
