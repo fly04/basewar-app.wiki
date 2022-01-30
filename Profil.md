@@ -14,4 +14,4 @@ Le détail d'une base qui vous appartient vous permet de la localiser sur la car
 
 Vous pouvez avoir une vue d'ensemble de quels utilisateurs a investit dans votre base et accéder à leur profil, comme sur le classement.
 
-<img src="https://i.imgur.com/Pxr3InA.png" width="25%">
+<img src="https://i.imgur.com/txxq4Rb.png" width="25%">
