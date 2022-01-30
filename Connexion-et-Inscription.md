@@ -1,4 +1,4 @@
-# Inscription
+# Inscription
 
 Pour vous inscrire, pas besoin de confirmation par mail. Il suffit de renseigner un nom d'utilisateur (entre 3 et 30 caractère) et un mot de passe. Si le nom d'utilisateur n'a pas déjà été pris, vous serez automatiquement inscrit !
 
