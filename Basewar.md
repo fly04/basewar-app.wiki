@@ -1,6 +1,6 @@
 Bienvenue sur le Wiki de l'application Basewar.
 
-# Description
+# Qu'est-ce que Basewar?
 
 Basewar est un petit jeu de gestion en temps réel qui utilise votre localisation. Le but est de créer des bases là où vous vous trouver pour générer de l'argent. Cet argent peut être utilisé pour créer d'autres bases et augmenter potentiellement vos revenus. Plus de personnes se trouvent dans une base, plus vous gagnez de l'argent !
 
@@ -10,7 +10,7 @@ Ce n'est pas tout. En passant dans les bases d'autres personnes, vous pouvez inv
 
 Toutes les informations de vos revenus se trouvent dans l'en-tête, à droite: combien vous avez de sous au total et combien vous gagnez par seconde.
 
-# Connexion et incription
+# Connexion et inscription
 
 Pour vous inscrire, pas besoin de confirmation par mail. Il suffit de renseigner un nom d'utilisateur (entre 3 et 30 caractère) et un mot de passe. Si le nom d'utilisateur n'a pas déjà été pris, vous serez automatiquement inscrit !
 
