@@ -8,7 +8,7 @@ Vous pouvez également avoir une vue d'ensemble de toutes vos bases et accéder 
 <img src="https://i.imgur.com/eGBaSBN.png" width="25%">
 <img src="https://i.imgur.com/Q4roPDf.png" width="25%">
 
-## Détail d'une base
+## Détail d'une base
 
 Le détail d'une base qui vous appartient vous permet de la localiser sur la carte ou de la renommer. À nouveau, le nom sera ignoré si un nom similaire existe déjà !
 
