@@ -12,4 +12,6 @@ Vous pouvez également avoir une vue d'ensemble de toutes vos bases et accéder 
 
 Le détail d'une base qui vous appartient vous permet de la localiser sur la carte ou de la renommer. À nouveau, le nom sera ignoré si un nom similaire existe déjà !
 
+Vous pouvez avoir une vue d'ensemble de quels utilisateurs a investit dans votre base et accéder à leur profil, comme sur le classement.
+
 <img src="https://i.imgur.com/Pxr3InA.png" width="25%">
