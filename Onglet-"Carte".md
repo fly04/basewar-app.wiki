@@ -9,7 +9,7 @@ La carte permet de :
 La position du joueur est indiquée en temps réelle à travers une icone de personnage sur la carte.
 À l'aide du bouton dans l'angle inférieur droit, le joueur peut recentrer facilement la carte sur sa position.
 
-![](https://i.imgur.com/5xxZJjl.png)
+<img src="https://i.imgur.com/5xxZJjl.png" width="25%">
 
 
 ## Visualisation des bases
