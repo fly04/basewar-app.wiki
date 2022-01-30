@@ -17,9 +17,9 @@ Sur la carte, les bases apparaissent sous la forme d'épingle. Le rayon dans leq
 Les bases dans lesquelles ne se trouvent aucun joueur à un instant t sont de couleur bleue.
 Les bases dans lesquelles se trouvent au moins un joueur à un instant t sont de couleur rouge. En survolant une base rouge, il est possible de savoir combien de joueurs se trouvent dans celle-ci.
 
-![](https://i.imgur.com/KzfITMM.png)
+<img src="https://i.imgur.com/KzfITMM.png" width="25%">
 
-![](https://i.imgur.com/lekGfEG.png)
+<img src="https://i.imgur.com/lekGfEG.png" width="25%">
 
 
 ## Création de base
@@ -29,7 +29,7 @@ Plusieurs contraintes doivent être respectées :
 - Aucune autre base ne doit se trouver dans un rayon de 400m.
 Si toutes les conditions sont remplies, le joueur se voit demander de nommer sa base et celle-ci est ensuite crée.
 
-![](https://i.imgur.com/50t7xMs.png)
+<img src="https://i.imgur.com/50t7xMs.png" width="25%">
 
 
 ## Création d'investissement
@@ -40,7 +40,7 @@ Plusieurs contraintes doivent être respectées :
 - Le joueur doit ne pas déjà avoir investi dans la base en question.
 Si toutes les conditions sont remplies, le joueur peut ainsi créer un investissement.
 
-![](https://i.imgur.com/CTuDEZK.png)
+<img src="https://i.imgur.com/CTuDEZK.png" width="25%">
 
 
 
