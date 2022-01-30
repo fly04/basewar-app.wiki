@@ -3,3 +3,4 @@ Pour vous inscrire, pas besoin de confirmation par mail. Il suffit de renseigner
 Pour vous connecter, renseignez le nom d'utilisateur couplé au mot de passe précédemment créé. Attention à ne pas oublier votre mot de passe !
 
 <img src="https://i.imgur.com/eKf30KZ.png" width="25%">
+<img src="https://i.imgur.com/VE24hZR.png" width="25%">
